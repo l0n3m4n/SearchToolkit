@@ -6023,8 +6023,8 @@ of image- and audio-files</td>
     </tr>
     <tr>
       <td><img src="assets/dorking/usersearch.org.jpg"></td>
-      <td><b>usersearch.org</b></td>
-      <td><a href="https://usersearch.org/">Website</a></td>
+      <td><b>UserSearch.com</b></td>
+      <td><a href="https://usersearch.com/">Website</a></td>
       <td>Find someone by username or email on Social Networks, Dating Sites, Forums, Crypto Forums, Chat Sites and Blogs</td>
     </tr>
     <tr>
