@@ -6030,7 +6030,7 @@ of image- and audio-files</td>
     </tr>
     <tr>
       <td><img src="assets/dorking/usersearch.org.jpg"></td>
-      <td><b>UserSearch.com</b></td>
+      <td><b>UserSearch</b></td>
       <td><a href="https://usersearch.com/">Website</a></td>
       <td>Find someone by username or email on Social Networks, Dating Sites, Forums, Crypto Forums, Chat Sites and Blogs</td>
     </tr>
