@@ -3053,6 +3053,14 @@ In the top 1 million sites there are 590 [lastview: 07-15-24] sites ending with 
  
 
 <tr>
+<td><img src="assets/default_logo.png"></td>
+<td><b>NetAPI</b></td>
+<td><a href="https://netapi.com/datasets-all-domains/">Website</a></td>
+<td>Daily lists of all registered domains per TLD with IP, nameservers, registrar and WHOIS dates, plus newly registered and deleted domains</td>
+</tr>
+ 
+
+<tr>
 <td><img src="assets/domains/pentest-tools.png"></td>
 <td><b>Pentest Tools</b></td>
 <td><a href="https://pentest-tools.com/information-gathering/find-subdomains-of-domain">Website</a></td>
@@ -3679,18 +3687,6 @@ In the top 1 million sites there are 590 [lastview: 07-15-24] sites ending with 
       <td><b>PulseDive</b></td>
       <td><a href="https://pulsedive.com/">Website</a></td>
       <td>Threat intelligence made easy</td>
-    </tr>
-    <tr>
-      <td><img src="assets/threat-intelligence/ThreatCrowd.jpg"></td>
-      <td><b>ThreatCrowd</b></td>
-      <td><a href="https://threatcrowd.org/">Website</a></td>
-      <td>A Search Engine for Threats</td>
-    </tr>
-    <tr>
-      <td><img src="assets/threat-intelligence/ThreatMiner.png"></td>
-      <td><b>ThreatMiner</b></td>
-      <td><a href="https://www.threatminer.org/">Website</a></td>
-      <td>Data Mining for Threat Intelligence</td>
     </tr>
     <tr>
       <td><img src="assets/threat-intelligence/VirusTotal.png"></td>
