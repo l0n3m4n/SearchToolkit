@@ -1573,6 +1573,13 @@ designed for scanning and cataloging internet assets.</td>
 </tr>
 
 <tr>
+<td></td>
+<td><b>es-chromium</b></td>
+<td><a href="https://eyalsec.com/tools/es-chromium">Website</a></td>
+<td>(Web): Free online DOM XSS scanner that shows where URL data reaches HTML or script.</td>
+</tr>
+
+<tr>
 <td><img src="assets/vulnerability-scanner/nmap.jpg"></td>
 <td><b>Nmap</b></td>
 <td><a href="https://github.com/nmap/nmap">GitHub</a></td>
