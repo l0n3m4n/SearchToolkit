@@ -4938,6 +4938,12 @@ Mobile Security Framework (MobSF) is an automated, all-in-one mobile application
 <td><a href="https://github.com/simsong/bulk_extractor">Github</a>
 <td>high-performance tool it is a "get evidence" button that rapidly scans any kind of input (disk images, files, directories of files, etc) and extracts structured information such as email addresses, credit card numbers, JPEGs and JSON snippets without parsing the file system or file system structures. </td>
 </tr>
+<tr>
+<td><img src="assets/default_logo.png"></td>
+<td><b>Card Lifeboat</b></td>
+<td><a href="https://cardlifeboat.com/">Website</a>
+<td>Recover deleted photos and videos from SD cards and USB sticks, with previews. A Mac reads the card itself; Windows scans a card image file only. Scanning, previews and 10 saved files are free; more is one payment, no subscription.</td>
+</tr>
 <td><img src="assets/forensics/carving/FLARE-floss.png"></td>
 <td><b>FLARE-floss</b></td>
 <td><a href="https://github.com/mandiant/flare-floss">Github</a>
